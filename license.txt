@@ -1,0 +1,2 @@
+# Cynosure VIP BlackScreen License Database
+# Managed via CynosureKeygen.exe (Encrypted records + PC HWID limits)
